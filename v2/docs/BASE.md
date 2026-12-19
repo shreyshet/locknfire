@@ -51,7 +51,7 @@ collides.
 
 ## Hardware (see the BOM sheet)
 
-4 in lazy susan, 608ZZ, M8×90 bolt + nyloc + 2 washers, NEMA 17, KW12 microswitch + 2× M2×10, about 23 M3
+4 in lazy susan, 608ZZ, M8×90 bolt + nyloc + 2 washers, NEMA 17, KW12 microswitch + 2× M2×10, 30 M3
 heat-set inserts, M3 screws (lid 6× M3×8, deck 3× M3×10, motor 4× M3×10, bracket feet 4× M3×8,
 boards 8× M3×6, jack screw M3×12 + nut, pinion M3×6 as a set screw + nut), and a 12 mm-bushing ARM
 toggle rated ≥ 5 A DC. The ARM toggle is also the power kill switch.
